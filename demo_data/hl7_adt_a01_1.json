@@ -1,0 +1,26 @@
+{
+  "messageType": "ADT^A01",
+  "segments": {
+    "MSH": {
+      "field_1": "|",
+      "field_2": "^~\\&",
+      "sendingApplication": "Hospital",
+      "dateTime": "202604251000"
+    },
+    "PID": {
+      "patientID": "12345",
+      "familyName": "Doe",
+      "givenName": "John"
+    },
+    "OBX": [
+      {
+        "value": "14.80",
+        "unit": "10^9/l"
+      },
+      {
+        "value": "5.00-10.00",
+        "unit": "normal"
+      }
+    ]
+  }
+}
