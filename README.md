@@ -1,5 +1,6 @@
 # Jason Toon Converter ("jason_toon")
 
+```text
 ❯ build/jason_toon -i demo_data/hl7_adt_a01_1.json -m
  __________________________________
 / messageType: ADT^A01             \
@@ -22,6 +23,7 @@
             (__)\       )\/\
                 ||----w |
                 ||     ||
+```
 
 
 `jason_toon` is a lightweight, fast C++ command-line utility for converting standard JSON data into the **[Token-Oriented Object Notation (TOON)](https://toonformat.dev/)** format. 
