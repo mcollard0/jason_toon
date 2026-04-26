@@ -129,3 +129,6 @@ segments:
     10^9/l,14.80
     normal,5.00-10.00
 ```
+
+<img width="668" height="535" alt="image" src="https://github.com/user-attachments/assets/fc846208-7907-4a78-a695-8e91b0594a4c" />
+
